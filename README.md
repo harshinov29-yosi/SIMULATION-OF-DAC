@@ -5,13 +5,12 @@
 
 To Design the Digital to Analog Converter circuit using LT-Spice
 
-
 ## SOFTWARE REQUIRED: 
 
 LT-Spice
 
 ## SIMULATION OUTPUT:
-![Uploading image.png…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/e2eaf599-6e6f-4537-9d1e-736d529a4158" />
 
 ## PROCEDURE:
 
