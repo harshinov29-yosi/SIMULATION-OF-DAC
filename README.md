@@ -1,18 +1,17 @@
 # SIMULATION-OF-DAC
 
 ## SIMULATION OF DIGITAL TO ANALOG CONVERTERS 
-## AIM : To Design the Digital to Analog Converter circuit using LT-Spice
+## AIM : 
+
+To Design the Digital to Analog Converter circuit using LT-Spice
 
 
-## SOFTWARE REQUIRED: LT-Spice
+## SOFTWARE REQUIRED: 
 
-
-
-
-
+LT-Spice
 
 ## SIMULATION OUTPUT:
-
+![Uploading image.png…]()
 
 ## PROCEDURE:
 
