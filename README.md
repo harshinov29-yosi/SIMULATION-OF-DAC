@@ -30,8 +30,6 @@ LT-Spice
 - Record the simulation results.
 
 
+## RESULT:
 
-
-
-RESULT:
 Thus the LT-SPICE Tool has been studied and Digital to Analog circuit is simulated.
